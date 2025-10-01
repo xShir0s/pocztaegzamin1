@@ -1,0 +1,11 @@
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\bin\Debug\pocztaegzamin1.exe.config
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\bin\Debug\pocztaegzamin1.exe
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\bin\Debug\pocztaegzamin1.pdb
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.Form1.resources
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.Properties.Resources.resources
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.csproj.GenerateResource.cache
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.exe
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.pdb
+C:\Users\5m\Desktop\pocztaegzamin1\pocztaegzamin1\obj\Debug\pocztaegzamin1.exe.config
